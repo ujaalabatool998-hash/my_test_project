@@ -9,7 +9,7 @@ Original file is located at
 
 import streamlit as st
 st.markdown(
-    """<style>
+    """,<style>
     div.stButton>button:first-child{
     background-color:#ffb6c1;
     color:white;
@@ -20,8 +20,8 @@ st.markdown(
     background-color:#ff69b4;
     }
     </style>
-    """
-    unsafe-allow-html=True)
+    """,
+    unsafe_allow_html=True)
     
     
 st.set_page_config(page_title="MeriApp",page_icon="🤖")
