@@ -8,12 +8,14 @@ Original file is located at
 """
 
 import streamlit as st
+st.set_page_config(page_title="MeriApp",page_icon="🤖")
+st.markdown("Meri payari App😘")
 Questions = ['q1', 'q2', 'q3', 'q4', 'q5']
 Answers =  ['a1', 'a2', 'a3', 'a4', 'a5']
 def bot_chalao():
-    st.write("What is your Question number:")
+    st.write("What is your Question number:😊(")
     st.write(Questions)
-    User_Question = st.selectbox("What is your question",Questions)
+    User_Question = st.selectbox("What is your question🤔",Questions)
     index = Questions.index(User_Question)
     st.write(Answers[index])
 bot_chalao()
