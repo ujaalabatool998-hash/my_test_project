@@ -8,6 +8,22 @@ Original file is located at
 """
 
 import streamlit as st
+st.markdown(
+    """<style>
+    div.stButton>button:first-child{
+    background-color:#ffb6c1;
+    color:white;
+    border-radius:5px;
+    border:none;
+    }
+    div.stButton>button:first-child:hover{
+    background-color:#ff69b4;
+    }
+    </style>
+    """
+    unsafe-allow-html=True)
+    
+    
 st.set_page_config(page_title="MeriApp",page_icon="🤖")
 st.markdown("Meri payari App😘")
 Questions = ['q1', 'q2', 'q3', 'q4', 'q5']
