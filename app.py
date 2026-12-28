@@ -31,5 +31,6 @@ def apply_style():
         show_questions_answers()
         main()
         
+        
             
 
