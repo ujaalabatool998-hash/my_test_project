@@ -30,6 +30,7 @@ def apply_style():
         st.write("neeche hamari shop ke sawal jawab diye gaye hain:")
         show_questions_answers()
         main()
+        st.write("HELLO")
         
         
             
