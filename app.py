@@ -35,6 +35,7 @@ def apply_style():
         st.set_page_config(page_title="bhai ki shop",page_icon="🛍️")
         apply_style()
         st.title("😊 bhai ki garments shop")
+        
         st.write("neeche hamari shop ke sawal jawab diye gaye hain:")
         show_questions_answers()
         main()
