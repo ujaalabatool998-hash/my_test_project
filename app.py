@@ -19,10 +19,9 @@ def apply_style():
     </style>
     """,unsafe_allow_html=True)
     def show_questions_answers():
-        for i in range(len(questions)):
-            st.write(f"**Q{i+1}:**{questions[i]}")
-            st.write(f"Ans:**{answers[i]}")
-            st.write("---")
+        for i, (question, answer) in enumerate(questions_answers.items()):
+            st.subheader(f"{i+1}. {question}")
+            st.write(answer)
     def main():
         apply_style()
         st.title("😊 bhai ki garments shop")
