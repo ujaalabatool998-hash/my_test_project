@@ -19,8 +19,8 @@ def apply_style():
     </style>
     """,unsafe_allow_html=True)
     def show_zip(questions_answers):
-        for i, (question, answer) in enumerate(questions_answers.items()):
-            st.subheader(f"{i+1}. {question}")
+        for  (question, answer) in (questions_answers.items()):
+            st.subheader(question)
             st.write(answer)
     def main():
         apply_style()
