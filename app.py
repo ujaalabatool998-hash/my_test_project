@@ -8,31 +8,35 @@ Original file is located at
 """
 
 import streamlit as st
-st.markdown(
-    """,<style>
+Questions = ["q1", "q2", "q3", "q4", "q5"]
+Answers = ["a1", "a2", "a3", "a4","a5"]
+def apply_style():
+    st.markdown("""
+    <style>
     div.stButton>button:first-child{
-    background-color:#ffb6c1;
+    background-color:#7b66c1;
     color:white;
-    border-radius:5px;
     border:none;
+    padding:10px 25px;
+    font-size:18px;
     }
     div.stButton>button:first-child:hover{
-    background-color:#ff69b4;
+    background-color:#5f4aa8;
+    color:white;
     }
     </style>
-    """,
-    unsafe_allow_html=True)
-    
-    
-st.set_page_config(page_title="MeriApp",page_icon="🤖")
-st.markdown("Meri payari App😘")
-Questions = ['q1', 'q2', 'q3', 'q4', 'q5']
-Answers =  ['a1', 'a2', 'a3', 'a4', 'a5']
-def bot_chalao():
-    st.write("What is your Question number:😊(")
-    st.write(Questions)
-    User_Question = st.selectbox("What is your question🤔",Questions)
-    index = Questions.index(User_Question)
-    st.write(Answers[index])
-bot_chalao()
+    """,unsafe_allow_html=True)
+    def show_questions_answers():
+        for i in range(len(questions)):
+            st.write(f"**Q{i+1}:**{questions[i]}")
+            st.write(f"Ans:**{answers[i]}")
+            st.write("---")
+    def main():
+        st.set_page_config(page_title="bhai ki shop",page_icon="🛍️")
+        apply_style()
+        st.title("😊 bhai ki garments shop")
+        st.write("neeche hamari shop ke sawal jawab diye gaye hain:")
+        show_questions_answers()
+        main()
+            
 
