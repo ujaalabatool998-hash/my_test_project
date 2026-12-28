@@ -27,7 +27,7 @@ def apply_style():
         st.title("😊 bhai ki garments shop")
         
         st.write("neeche hamari shop ke sawal jawab diye gaye hain:")
-        show_questions_answers()
+        show_zip(questions_answers)
         main()
         st.write("HELLO")
         
