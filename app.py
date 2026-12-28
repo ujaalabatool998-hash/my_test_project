@@ -3,6 +3,7 @@
 
 
 import streamlit as st
+st.set_page_config(page_title="bhai ki shop",page_icon="🛍️")
 questions = ["q1", "q2", "q3", "q4", "q5"]
 answers = ["a1", "a2", "a3", "a4","a5"]
 def apply_style():
@@ -23,7 +24,6 @@ def apply_style():
             st.write(f"Ans:**{answers[i]}")
             st.write("---")
     def main():
-        st.set_page_config(page_title="bhai ki shop",page_icon="🛍️")
         apply_style()
         st.title("😊 bhai ki garments shop")
         
